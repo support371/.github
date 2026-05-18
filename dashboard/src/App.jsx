@@ -151,7 +151,7 @@ export default function LiquidationDashboard() {
       <ComplianceHeader />
 
       {/* 2. RED ZONE: The Warning Banner */}
-      <div className="w-full max-w-5xl bg-red-500/10 border border-red-500/50 rounded-lg p-4 mb-8 flex items-center animate-pulse">
+      <div className="w-full max-w-5xl bg-red-500/10 border border-red-500/50 rounded-lg p-4 mb-8 flex items-center">
         <AlertTriangle className="text-red-500 w-8 h-8 mr-4" />
         <div>
           <h2 className="text-red-500 font-bold text-lg tracking-wider">DASHBOARD HEALTH: CRITICAL</h2>
@@ -201,14 +201,14 @@ export default function LiquidationDashboard() {
           <div className="flex flex-col items-center justify-center flex-grow py-8">
             {/* The "Stimulating" Arrow - Pulsing Red */}
             <div className="relative">
-              <div className="absolute inset-0 bg-red-500 blur-xl opacity-20 animate-pulse rounded-full"></div>
-              <ArrowDown className="w-32 h-32 text-red-600 animate-bounce" strokeWidth={1} />
+              <div className="absolute inset-0 bg-red-500 blur-xl opacity-20 rounded-full"></div>
+              <ArrowDown className="w-32 h-32 text-red-600" strokeWidth={1} />
             </div>
             <h2 className="text-2xl text-white font-light mt-4">Depleting</h2>
           </div>
 
           <div className="w-full bg-slate-800 h-2 rounded-full overflow-hidden mt-4">
-            <div className="h-full bg-red-600 w-full animate-[shimmer_2s_infinite] origin-left scale-x-100 transition-transform"></div>
+            <div className="h-full bg-red-600 w-full"></div>
           </div>
         </div>
 
